@@ -126,4 +126,3 @@ movie-recommendation-system/
 
 Dataset provided by [GroupLens Research](https://grouplens.org/).
 
-This project was developed as a collaborative learning project. 
